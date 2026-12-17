@@ -295,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/monish-576/DSA/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1641-count-sorted-vowel-strings](https://github.com/monish-576/DSA/tree/master/1641-count-sorted-vowel-strings) |
 | [1755-closest-subsequence-sum](https://github.com/monish-576/DSA/tree/master/1755-closest-subsequence-sum) |
+| [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/monish-576/DSA/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/monish-576/DSA/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## String
 |  |
@@ -599,6 +600,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/monish-576/DSA/tree/master/1518-water-bottles) |
 | [1641-count-sorted-vowel-strings](https://github.com/monish-576/DSA/tree/master/1641-count-sorted-vowel-strings) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/monish-576/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/monish-576/DSA/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/monish-576/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/monish-576/DSA/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2396-strictly-palindromic-number](https://github.com/monish-576/DSA/tree/master/2396-strictly-palindromic-number) |
