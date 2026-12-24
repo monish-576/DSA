@@ -602,6 +602,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/monish-576/DSA/tree/master/0048-rotate-image) |
 | [0258-add-digits](https://github.com/monish-576/DSA/tree/master/0258-add-digits) |
 | [0279-perfect-squares](https://github.com/monish-576/DSA/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/monish-576/DSA/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/monish-576/DSA/tree/master/0368-largest-divisible-subset) |
 | [0486-predict-the-winner](https://github.com/monish-576/DSA/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/monish-576/DSA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -1256,6 +1257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/monish-576/DSA/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/monish-576/DSA/tree/master/2396-strictly-palindromic-number) |
 ## Cartesian Tree
 |  |
