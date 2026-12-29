@@ -1,4 +1,5 @@
- SELECT NAME AS CUSTOMERS FROM CUSTOMERS
-WHERE ID NOT IN(
-SELECT CUSTOMERID FROM ORDERS
-)
+# Write your MySQL query statement below
+select a.name as Customers from Customers a
+left join Orders b
+on a.id=b.customerId
+where b.customerId is NULL;
