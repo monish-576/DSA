@@ -1014,6 +1014,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0610-triangle-judgement](https://github.com/monish-576/DSA/tree/master/0610-triangle-judgement) |
 | [0619-biggest-single-number](https://github.com/monish-576/DSA/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/monish-576/DSA/tree/master/0620-not-boring-movies) |
+| [1211-queries-quality-and-percentage](https://github.com/monish-576/DSA/tree/master/1211-queries-quality-and-percentage) |
 | [1683-invalid-tweets](https://github.com/monish-576/DSA/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/monish-576/DSA/tree/master/1729-find-followers-count) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/monish-576/DSA/tree/master/1741-find-total-time-spent-by-each-employee) |
