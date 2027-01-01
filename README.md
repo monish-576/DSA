@@ -1017,6 +1017,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/monish-576/DSA/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/monish-576/DSA/tree/master/1729-find-followers-count) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/monish-576/DSA/tree/master/1741-find-total-time-spent-by-each-employee) |
+| [1873-calculate-special-bonus](https://github.com/monish-576/DSA/tree/master/1873-calculate-special-bonus) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/monish-576/DSA/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Interactive
 |  |
